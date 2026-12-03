@@ -1,5 +1,5 @@
 🚗 Car Price Prediction Using Machine Learning
-Project Overview
+📌 Project Overview
 
 Car Price Prediction is a Machine Learning regression project designed to estimate the selling price of a car based on its relevant features and specifications.
 
@@ -32,7 +32,7 @@ Seaborn	Statistical visualization
 Scikit-learn	Machine Learning and model evaluation
 Jupyter Notebook	Development environment
 
-Adjust this list according to the libraries actually used in the project.
+Note: Update this list according to the libraries actually used in the project.
 
 ⚙️ Machine Learning Workflow
 Data Collection: Load the car price dataset.
